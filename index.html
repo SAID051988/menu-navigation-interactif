@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliothèque Municipale</title>
+   <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--Lien CSS-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li>
+                    <a href="#accueil">Accueil</a>
+                    <ul class="sous-menu">
+                        <li><a href="#presentation">Présentation</a></li>
+                        <li><a href="#horaires">Horaires d'ouverture</a></li>
+                        <li><a href="#nouveau">Nouvéautés</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#catalogue">Catalogue</a>
+                    <ul class="sous-menu">
+                        <li><a href="#liste">Liste de livres</a></li>
+                        <li><a href="#categories">Catégories</a></li>
+                        <li><a href="#formulaire-recherche">Formulaire de recherche</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#services">Services</a>
+                    <ul class="sous-menu">
+                        <li><a href="#inscription">Inscription</a></li>
+                        <li><a href="#pret">Pret de livres</a></li>
+                        <li><a href="#espaces">Espaces numériques</a></li>
+                        <li><a href="#animations">Animations/Ateliers</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#contact">Contact</a>
+                    <ul class="sous-menu">
+                        <li><a href="#formulaire-contact">Formulaire de contact</a></li>
+                        <li><a href="#adresse">Adresse</a></li>
+                        <li><a href="#informations">Informations pratique</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </nav>
+    </header><br><br>
+    <main class="contneu-principal">
+    <section id="accueil" class="accueil">
+             <h2>Accueil</h2>
+            <p>Bienvenu à la Bibliothèque Municipale de Montereau-Fault-Yonne</p>
+            <img src="images/Photo Accueil @bu.jpg"alt="photo d'accueil de la médiathèque"><br><br>
+            <section id ="presentation" class="presentation">
+                      <h2>Présentation</h2>
+                      <p>La bibliothèque municipale de Montereau-Fault-Yonne est une bibliothèque de lecture publique ouverte à toute personne en recherche d’information ou en formation.<br>
+                         Elle propose des espaces de lecture et de travail, des collections encyclopédiques sur tous supports consultables sur place, ainsi que des activités culturelles.<br>
+                         Elle s’adresse aussi aux parents d’enfants, mais ne dispose pas d’espace ni de collection spécifiquement dédiée au jeune public.</p>
+                      <img src="images/Presnta@Bu.jpg"alt="photo de présentation de la médiathèque">
+                 </section><br><br>
+                 <section id="horaires" class="horaires">
+                    <h2>Horaires</h2>
+                    <p>
+                        Lundi :fermé <br>
+                        Mardi : 10h–12h / 14h–18h<br>
+                        Mercredi :Mercredi : 10h–18h<br>
+                        Jeudi : Jeudi : 10h–12h / 14h–19h<br>
+                        Vendredi : 10h–12h / 14h–18h<br>
+                        Samedi :9h–12h / 14h–17h <br>
+                        </p>
+
+                    </p>
+                 </section><br><br>
+                 <section id="nouveau" class="nouveau">
+                    <h2>Nouveautés</h2>
+                    <p><b>Aimer :</b>Sarah Chiche, Auteur | Julliard | 2025</p>
+                    <img src="images/Aimer@sara.png"alt="photo du livre"><br><br><br>
+                    <p>Suisse, 1984. Margaux, neuf ans, se jette dans les eaux glacées du lac Léman. Pétrifié, Alexis, son camarade de classe, assiste à son sauvetage.<br>
+                     Entre les deux enfants naît alors une complicité vibrante.<br>
+                     Mais bientôt, Margaux disparaît mystérieu[...]</p><br><br><br>
+                     <p><b>Alter ego :</b> Thibault Cauvin, Auteur | Paris : JC Lattès | DL 2025</p><br>
+                     <img src="images/Alter-ego@SAID.png"alt="photo du livre alter ego"><br><br>
+                     <p>De Julia, fleuriste à Rio, enivrante de naïveté ou de sagesse, à Moussa, maître du temps ouagalais qui enseigne les bienfaits de ralentir, <br>
+                    en passant par Leïla, Algérienne malvoyante révélant les secrets de l écoute, ou encore Dragana, Lady hong[...]</p><br><br><br>
+                    <p><b>Ava</b>
+                      Ana Mirallès, Auteur ; Emilio Ruiz, Auteur ; Geneviève Maubille, Traducteur | Bruxelles : Dargaud | 2024</p><br>
+                      <img src="images/Ava-Bu.png"alt="photo du livre"><br><br>
+                      <p>Ava Gardner est née sous une bonne étoile, celle de Bethléem pourrait-on même préciser, elle qui vit le jour lors du réveillon de Noël 1922.<br>
+                         Ava Gardner, c'est 70 films en quarante ans de carrière : une petite étudiante en sténodactylo à la beau[...]</p><br>
+
+
+
+                 </section><br>
+
+    </section><br>
+    <section id="catalogue" class="catalogue">
+        <h2>Catalogue</h2>
+        <p>Nouveau ! Le catalogue de la médiathèque est désormais accessible depuis chez soi via le portail numérique du centre culturel </p><br>
+        <img src="images/catalogue-Montereau.jpg"alt="photo catalogue"><br><br>
+        <section id="liste" class="liste">
+            <h2>Liste des Livres</h2>
+            <p>Ci-dessous la liste  des livre  de la bu</p>
+            <!--Tableau-->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Titre du livre</th>
+                        <th>Auteur du livre</th>
+                        <th>Date d'apparition</th>
+                    </tr>
+                    <tbody>
+                        <tr>
+                            <td>Montereau – 12000 ans d’histoire, de Pincevent à Surville</td>
+                            <td>Patrice Prin</td>
+                            <td>2013</td>
+                        </tr>
+                        <tr>
+                            <td>Le Petit Prince</td>
+                            <td>Antoine de Saint‑Exupéry</td>
+                            <td>1943</td>
+                        </tr>
+                        <tr>
+                            <td>Le Comte de Monte‑Cristo</td>
+                            <td>Alexandre Dumas</td>
+                            <td>1846</td>
+                        </tr>
+                        <tr>
+                            <td>Germinal</td>
+                            <td>Émile Zola</td>
+                            <td>1885</td>
+                        </tr>
+                        <tr>
+                            <td>La Peste</td>
+                            <td>Albert Camus</td>
+                            <td>1947</td>
+                        </tr>
+                        <tr>
+                            <td>Les Misérables</td>
+                            <td>Victor Hugo</td>
+                            <td>1862</td>
+                        </tr>
+                        <tr>
+                            <td>Candide</td>
+                            <td>Voltaire</td>
+                            <td>1759</td>
+                        </tr>
+                        <tr>
+                            <td>Madame Bovary</td>
+                            <td>Gustave Flaubert</td>
+                            <td>1857</td>
+                        </tr>
+                        <tr>
+                            <td>Les Fleurs du mal</td>
+                            <td>Charles Baudelaire</td>
+                            <td>1857</td>
+                        </tr>
+                        <tr>
+                            <td>Notre-Dame de Paris</td>
+                            <td>Victor Hugo</td>
+                            <td>1831</td>
+                        </tr>
+                        <tr>
+                            <td>À la recherche du temps perdu</td>
+                            <td>Marcel Proust</td>
+                            <td>1913</td>
+                        </tr>
+                        <tr>
+                            <td>La Condition humaine</td>
+                            <td>André Malraux</td>
+                            <td>1933</td>
+                        </tr>
+                        <tr>
+                            <td>Les Trois Mousquetaires</td>
+                            <td>Alexandre Dumas</td>
+                            <td>1844</td>
+                        </tr>
+                        <tr>
+                            <td>L'Étranger</td>
+                            <td>Albert Camus</td>
+                            <td>1942</td>
+                        </tr>
+                        <tr>
+                            <td>Bel-Ami</td>
+                            <td>Guy de Maupassant</td>
+                            <td>1885</td>
+                        </tr>
+                        <tr>
+                            <td>Les Liaisons dangereuses</td>
+                            <td>Pierre Choderlos de Laclos</td>
+                            <td>1782</td>
+                        </tr>
+                        <tr>
+                            <td>Voyage au centre de la Terre</td>
+                            <td>Jules Verne</td>
+                            <td>1864</td>
+                        </tr>
+                        <tr>
+                            <td>Gargantua</td>
+                            <td>François Rabelais</td>
+                            <td>1534</td>
+                        </tr>
+                    </tbody>
+                </thead>
+            </table>
+
+        </section><br><br>
+        <section id="categories" class="categories">
+            <h2>Categories</h2>
+            <p>Ci-dessous:La liste des categories des livres</p>
+            <ul>
+                <li>Romans</li>
+                <li>Bandes dessinées</li>
+                <li>Poésie</li>
+                <li>Histoire</li>
+                <li>Sciences / Techniques</li>
+                <li>Jeunesse / Enfants</li>
+                <li>Sciences humaines</li>
+                <li>Mangas</li>
+                <li>Philosophie</li>
+                <li>Art / Beaux-arts</li>
+            </ul>
+        </section><br><br>
+        <section id="formulaire-recherche" class="formulaire">
+            <h2>Formulaire de recherche</h2>
+            <form action="#"method="get"class="search-form"><br>
+                <label for="search">Rechercher un livre:</label><br>
+                <input type="text"id="search"name="search"placeholder="Entrez un titre , auteur,.."><br>
+                <button type="submit">Rechercher</button><br>
+            </form>
+
+        </section><br>
+
+    </section>
+    <section id="services" class="services">
+        <h2>Services</h2>
+        <section id="inscription" class="inscription">
+            <h2>Formulaire d'inscription</h2>
+            <form action=""method="get"class="inscription">
+            <label for="nom">Nom:</label>
+            <input type="text"id="nom"name="nom"placeholder="Entrez votre nom">
+            <label for="prenom">Prénom:</label>
+            <input type="text"id="prenom"name="prenom"placeholder="Entrez votre prénom">
+            <label for="email">Email:</label>
+            <input type="email"id="email"name="email"placeholder="Entrez votre email">
+            <label for="date">Date de Naissance:</label>
+            <input type="date"id="date"name="date"placeholder="Entrez votre date de naissance">
+            <label for="tel">Téléphone:</label>
+            <input type="tel"id="tel"name="tel"placeholder="Entrez votre téléphone">
+            <button type="submit">S'inscire:</button>
+            </form>
+
+        </section><br><br>
+        <section id="pret" class="pret"></section>
+                <h2>Pret de livres</h2>
+                <p>Le prêt de livres est accessible aux adhérents de la bibliothèque. Les ouvrages sont empruntables pour une durée limitée.</p>
+                <form action=""method="get"class="search-type">
+                    <label for="search">Trouver un livre:</label>
+                    <input type="text"id="search"name="search"placeholder="Entre un titre, auteur,...">
+                    <button type="submit">Emprunter un livre</button>
+
+
+                </form>
+                </section><br><br>
+                <section id="espaces" class="espaces">
+                    <h2>Espaces numériques</h2>
+                    <p>Aux heures d'ouverture, les médiathèques mettent à disposition  des postes informatiques.</p>
+                    <img src="images/Numeriques.png"alt="photo de l'espace numérique de la Bu"><br><br>
+                    <ol>
+                        <li>Postes informatiques</li>
+                        <li>Wifi</li>
+                        <li>Photocopieurs ,imprimantes</li>
+                        <li>Pret de casques audios</li>
+                    </ol>
+                </section>
+                <section id="animations" class="animations">
+                    <h2>Animations/Atéliers</h2>
+                    <p>L’animation est composée de l’heure du conte, des samedis de la lecture et de Goûter-Thé-Lecture.</p>
+                    <img src="images/photo animation.png"alt="photo animations"><br><br>
+                    <img src="images/photo lecture.jpg"alt="photo lecture"><br><br>
+
+
+                </section>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <section id="formulaire-contact" class="formulaire-contact">
+            <h5>Formulaire de contact</h5>
+            <form action=""method="get" class="formulaire-contact">
+                <label for="nom">Nom:</label>
+                <input type="text"id="nom"name="nom"placeholder="Entrez votre Nom">
+                <label for="prenom">Prénom:</label>
+                <input type="text"id="prenom"name="prenom"placeholder="Entrez votre prénom">
+                <label for="email">Email:</label>
+                <input type="email"id="email"name="email"placeholder="Entrez votre email">
+                <label for="tel">Téléphone:</label>
+                <input type="tel"id="tel"name="tel"placeholder="Entrez votre téléphone">
+                <label for="adress">Adresse:</label>
+                <input type="adress"id="adress"name="adress"placeholder="Entrez votre adresse">
+                <label for="message">Message:</label>
+                <textarea name="message" id="message" cols="23"rows="4"></textarea>
+                <button type="submit"cols="24"rows="4">Envoyer le message</button>
+            </form>
+            
+        </section><br>
+        <section id="adresse"class="adresse">
+            <h2>Adresse</h2>
+            <p> La médiathèque se trouve à l'adresse:<br>
+                5 bis, bd du Maréchal Leclerc 77130 à Montereau-Fault-Yonne<br>
+            </p>
+        </section>
+        <section id="informations"class="informations">
+            <h2>Informations pratiques</h2>
+            <p>Téléphone : 01 64 70 38 95<br>
+             Adresse e-mail : contact.flaubert@ville-montereau77.fr<br>
+            La bibliothèque est accessible aux personnes à mobilité réduite (PMR).</p><br>
+            <img src="images/Capture-Maps.png"alt="Photo maps Bu"><br><br>
+        </section>
+
+    </section><br><br>
+    </main><br>
+<footer><br><br>
+    <div class="form-g">
+    <p>
+  Tél : 01 60 57 21 26<br>
+  Email : <a href="mailto:contact.flaubert@ville-montereau77.fr">contact.flaubert@ville-montereau77.fr</a>
+</p>
+</div>
+    <!--pied de page--> 
+    <div class="container">
+   <p>
+  <a href="#horaires" style="background-color: green; color: white; border: 3px solid black; border-radius: 4px; padding: 6px 10px;text-decoration:none;">
+    Voir les horaires
+  </a>
+</p>
+<p>
+  <a href="https://www.google.com/maps/place/5+Bis+Av.+du+Mar%C3%A9chal+Leclerc,+77130+Montereau-Fault-Yonne/@48.3810746,2.9518034,16z/data=!3m1!4b1!4m6!3m5!1s0x47ef42ca78560e9d:0x1c43759ff42f840c!8m2!3d48.3810746!4d2.9543783!16s%2Fg%2F11kj0mkxvr?entry=ttu"
+     target="_blank" rel="noopener noreferrer"style="background-color:green;color:white;border:3px solid black;border-radius:4px; padding: 6px 10px;text-decoration:none">
+    Accès-Médiathèque
+  </a>
+</p>
+
+<p><a href="#contact"style="background-color:green; color: white; border: 3px solid black; border-radius: 4px; padding: 6px 10px;text-decoration:none;">Contactez-nous</a></p>
+</div>
+<div class="form-g">
+<p>Mentions légales@Catalogue@PMB Services@Médiathèque Départementale 77</p>
+</div>
+
+</footer>  
+</body>
+</html>
